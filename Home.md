@@ -28,12 +28,19 @@ Latest online documentation: https://github.com/jolix/Low-Poly-Water/wiki
 
 Property | Description
 :---|:---
-Material | A low poly water material of choice.
-Camera | The main camera. This is used to grab the depth texture if Shore Blend is enabled.
+Material | The low poly water material of your choice.
+Grid Type | **Hexagonal:** Generates an hexagonal water plane. <br> **Square:** Generates a square water plane. <br> **Hexagonal LOD:** Generates an hexagonal water plane with LOD options. <br> **Custom:** Enables custom meshes to be used.
 Size | The size of the water plane.
-Scale | Change this property to get bigger or smaller triangles.
-Noise | Offset the vertices with random noise.
-Grid Type | **Hexagonal:** Generates an hexagonal water plane. <br> **Square:** Generates a square water plane.
+Noise | Offset the vertices with position-dependent noise.
+Receive Shadows | Enables shadows. If depth effects AND shadows are enabled, an extra camera will render to a Z-Buffer without the water mesh. Not suitable for low-end mobile and VR devices.
+Enable Reflection | Enables **planar** light reflections. This will not make sense for non-planar meshes. This adds an extra camera. Not suitable for low-end mobile and VR devices.
+Enable Refraction | Enables **planar** water refraction. This will not make sense for non-planar meshes. This adds an extra camera. Not suitable for low-end mobile and VR devices.
+Disable Pixel Lights | Disable pixel lights in the reflection render. Enable for better performance.
+Texture Size | The texture size of the reflection and refraction. Choose a lower size for better performance.
+Clip Plane Offset | The offset of the reflection plane. Increase if you see clipping artifacts.
+Reflect Layers | Unity Layers to render in the reflection pass.
+Refraction Layers | Unity Layers to render in the refraction pass.
+Sun | A direction light representing the sun. The script will automatically search for a directional light when no object is assigned.
 
 
 ### Lighting
