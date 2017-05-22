@@ -22,7 +22,7 @@ Latest online documentation: https://github.com/jolix/Low-Poly-Water/wiki
 
 ## Property Documentation
 
-### LowPolyWater.cs Script
+### LowPolyWater Component
 
 <a href="http://i.imgur.com/CJGXCQ7.png" target="_blank"><img src="http://i.imgur.com/CJGXCQ7.png"/></a>
 
