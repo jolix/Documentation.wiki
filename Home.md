@@ -1,6 +1,6 @@
 Welcome to the wiki and thank you for purchasing Low Poly Water!
 
-**Please consider rating the package in your [asset downloads](https://www.assetstore.unity3d.com/en/#!/account/downloads/search=Low%20Poly%20Water) or leave a review on the [asset page](http://u3d.as/GbJ). This will help the growth of this asset.**
+**Please consider [rating](https://www.assetstore.unity3d.com/en/#!/account/downloads/search=Low%20Poly%20Water) or leaving [a review](http://u3d.as/GbJ). This will help the growth of this asset.**
 
 
 For support and feedback: [jolixmail@gmail.com](mailto:jolixmail@gmail.com) 
