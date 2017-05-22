@@ -7,6 +7,12 @@ For support and feedback: [jolixmail@gmail.com](mailto:jolixmail@gmail.com)
 <br>
 Latest online documentation: https://github.com/jolix/Low-Poly-Water/wiki
 
+<strong>Supports:</strong><br>
+☑ Shader Model 3.0 or higher <br>
+☑ Mobile devices (SM 3.0+)<br>
+☑ Virtual reality devices<br>
+☑ Desktop and consoles<br>
+
 ## Getting Started
 
 1. Drag one of the water prefabs (inside the Prefab folder) to the scene.
