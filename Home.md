@@ -74,14 +74,9 @@ Refractive Distortion | Distort the refraction texture.
 Distortion Map | Use a normal texture to distort the reflection / refraction textures. The float value controls the tile-parameter allowing the distortion to scale.
 Distortion Speed | The moving velocity of the refraction  and reflection distortion.
 
-### Ripples
-
-Property | Description
-:---|:---
-Ripple Speed | The speed of the water ripples.
-Ripple Height | The amplitude of the water ripples.
-
 ### Waves
+
+<a href="http://i.imgur.com/03jWEHD.png" target="_blank"><img src="http://i.imgur.com/03jWEHD.png"/></a>
 
 Property | Description
 :---|:---
@@ -92,20 +87,36 @@ Wave Speed | The travel velocity of the waves.
 Wave Height | The amplitude of the waves.
 Wave Steepness | The steepness of the waves.
 Wave Direction | The travel direction of the waves.
+Ripple Speed | The speed of the water ripples.
+Ripple Height | The amplitude of the water ripples.
 
-### Shore Blend
+
+### Depth Effects
+
+<a href="http://i.imgur.com/3D3HodY.png" target="_blank"><img src="http://i.imgur.com/3D3HodY.png"/></a>
 
 Property | Description
 :---|:---
-Enable Shore | Toggles the shore blend feature. Toggle off for best performance.
-Shore Color | The color of the shore blend.
-Shore Intensity | The intensity of the blending/fading into the shore.
-Shore Distance | The distance from the edge intersection to start blending with the shore.
+Enable Foam | Toggles the foam (shore blending) feature. Toggle off for best performance.
+Foam Color | The color of the Foam.
+Foam Intensity | The intensity of the blending/fading into the shore.
+Foam Distance | The distance from the edge intersection to start blending with the shore.
+Enable HQ Foam | Toggles High Quality foam distortion. Toggle off for best performance.
+Foam Scale | The scale of the foam distortion.
+Foam Speed | The speed of the foam distortion.
+Foam Spread | The spreading amount of the foam distortion.
+Enable Light Absorption | Toggles the _Light Absorption__ effect. The water absorbs the light, so deeper parts of the water have a darker color. This uses the depth buffer to calculate the absorption.
+Depth Transparency | How deep the light gets through.
+Deep Water Color | The color of the deepest parts of the water.
 
 ### Other
 
+<a href="http://i.imgur.com/4U4FkE3.png" target="_blank"><img src="http://i.imgur.com/4U4FkE3.png"/></a>
+
+
 Property | Description
 :---|:---
+Global Scale | The global scale of the waves and ripples.
 Noise Texture (A) | A single-channel (8-bit alpha) texture with random numbers between 0 and 255.
-
+Show Surface Underwater | If this is enabled, back-face culling is turned off (_Cull Off_). An underwater system or underwater effects are not supported. Disable for best performance.
 
