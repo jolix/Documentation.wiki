@@ -33,8 +33,8 @@ Grid Type | **Hexagonal:** Generates an hexagonal water plane. <br> **Square:** 
 Size | The size of the water plane.
 Noise | Offset the vertices with position-dependent noise.
 Receive Shadows | Enables shadows. If depth effects AND shadows are enabled, an extra camera will render to a Z-Buffer without the water mesh. Not suitable for low-end mobile and VR devices.
-Enable Reflection | Enables **planar** light reflections. This will not make sense for non-planar meshes. This adds an extra camera. Not suitable for low-end mobile and VR devices.
-Enable Refraction | Enables **planar** water refraction. This will not make sense for non-planar meshes. This adds an extra camera. Not suitable for low-end mobile and VR devices.
+Enable Reflection | Enables **planar** light reflections. This will not make sense for non-planar meshes. This adds an extra camera. Not suitable for low-end mobile and VR devices. Does not support single-pass VR rendering.
+Enable Refraction | Enables **planar** water refraction. This will not make sense for non-planar meshes. This adds an extra camera. Not suitable for low-end mobile and VR devices. Does not support single-pass VR rendering.
 Disable Pixel Lights | Disable pixel lights in the reflection render. Enable for better performance.
 Texture Size | The texture size of the reflection and refraction. Choose a lower size for better performance.
 Clip Plane Offset | The offset of the reflection plane. Increase if you see clipping artifacts.
@@ -45,15 +45,23 @@ Sun | A direction light representing the sun. The script will automatically sear
 
 ### Lighting
 
+<a href="http://i.imgur.com/o3zUetw.png" target="_blank"><img src="http://i.imgur.com/o3zUetw.png"/></a>
+
 Property | Description
 :---|:---
-Color | The color of the water.
-Specular Gloss | Specular lighting gloss intensity.
+Color | The color of (shallow) the water.
+Deep Water Color | The color of the deep water. (Only if Light Absorption is enabled).
+Opacity | The opacity of the water.
 Specular | Specular lighting power.
-Specular Color | Specular lighting color.
-Smoothness | The smoothness of the water surface.
-Fresnel (A) | An 8-bit alpha texture approximating a fresnel lens. A default texture is provided in the Textures subfolder.
+Sun Color | Specular lighting color.
+Shadow Bias | Controls the shadow strength if shadows are enabled.
+Diffuse | Diffuse lighting influence.
+Enable Point Lights | Supports up to 4 point lights. Disable for better performance.
 Shading | **Flat:** Pixels inside a triangle have always the same color. Lighting is calculated in the vertex shader. <br> **VertexLit:** Lighting is calculated in the vertex shader. <br> **PixelLit:** Lighting is calculated in the fragment shader. Slowest option.
+
+
+
+Fresnel (A) | An 8-bit alpha texture approximating a fresnel lens. A default texture is provided in the Textures subfolder.
 
 ### Ripples
 
