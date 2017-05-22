@@ -120,3 +120,38 @@ Global Scale | The global scale of the waves and ripples.
 Noise Texture (A) | A single-channel (8-bit alpha) texture with random numbers between 0 and 255.
 Show Surface Underwater | If this is enabled, back-face culling is turned off (_Cull Off_). An underwater system or underwater effects are not supported. Disable for best performance.
 
+## Version Notes
+v2.00:
+- Reflection and refraction support
+- Shadow receiving
+- Custom mesh support
+- Static LOD grid
+- Foam distortion
+- Light absorption
+- Point light support (up to 4)
+- Inspector GUI overhaul
+
+v1.05:
+- Tiling is now possible with noise
+- Edge blend supports Single-pass stereo
+
+v1.04:
+- Fixed memory leak in Editor Mode
+- WaterFresnel texture set to Clamp
+- Fixed precision issues
+- Vertex Lit rendering path support
+
+v1.03: 
+- Waterchunks have now the same layer as the parent object
+- Fixed issues with SM2.0 mobiles
+- Fixed issues with iOS depth camera
+
+v1.02: 
+- Change size in X and Z directions
+- Fixed scaling issues
+- Shore blend for Orthographic camera
+- Opacity parameter
+- Option to write to depth buffer
+- Proper shore opacity
+
+v1.01: Meshes are not saved, but regenerated on load
