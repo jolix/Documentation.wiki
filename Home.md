@@ -120,7 +120,7 @@ Global Scale | The global scale of the waves and ripples.
 Noise Texture (A) | A single-channel (8-bit alpha) texture with random numbers between 0 and 255.
 Show Surface Underwater | If this is enabled, back-face culling is turned off (_Cull Off_). An underwater system or underwater effects are not supported. Disable for best performance.
 
-## Version Notes
+# Version Notes
 v2.00:
 - Reflection and refraction support
 - Shadow receiving
@@ -156,6 +156,6 @@ v1.02:
 
 v1.01: Meshes are not saved, but regenerated on load
 
-## Refunds
+# Refunds
 
 Refunds are possible within 14 days of purchasing the asset. Please contact [jolixmail@gmail.com](mailto:jolixmail@gmail.com) with your invoice number.
