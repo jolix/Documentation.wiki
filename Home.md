@@ -32,9 +32,9 @@ Material | The low poly water material of your choice.
 Grid Type | **Hexagonal:** Generates an hexagonal water plane. <br> **Square:** Generates a square water plane. <br> **Hexagonal LOD:** Generates an hexagonal water plane with LOD options. <br> **Custom:** Enables custom meshes to be used.
 Size | The size of the water plane.
 Noise | Offset the vertices with position-dependent noise.
-Receive Shadows | Enables shadows. If depth effects AND shadows are enabled, an extra camera will render to a Z-Buffer without the water mesh. Not suitable for low-end mobile and VR devices.
-Enable Reflection | Enables **planar** light reflections. This will not make sense for non-planar meshes. This adds an extra camera. Not suitable for low-end mobile and VR devices. Does not support single-pass VR rendering.
-Enable Refraction | Enables **planar** water refraction. This will not make sense for non-planar meshes. This adds an extra camera. Not suitable for low-end mobile and VR devices. Does not support single-pass VR rendering.
+Receive Shadows | Enables shadows. If depth effects AND shadows are enabled, an extra hidden camera will render to a Z-Buffer without the water mesh. Not suitable for low-end mobile and VR devices.
+Enable Reflection | Enables **planar** light reflections. This will not make sense for non-planar meshes. This adds an extra hidden camera. Not suitable for low-end mobile and VR devices. Does not support single-pass VR rendering.
+Enable Refraction | Enables **planar** water refraction. This will not make sense for non-planar meshes. This adds an extra hidden camera. Not suitable for low-end mobile and VR devices. Does not support single-pass VR rendering.
 Disable Pixel Lights | Disable pixel lights in the reflection render. Enable for better performance.
 Texture Size | The texture size of the reflection and refraction. Choose a lower size for better performance.
 Clip Plane Offset | The offset of the reflection plane. Increase if you see clipping artifacts.
@@ -105,7 +105,7 @@ Enable HQ Foam | Toggles High Quality foam distortion. Toggle off for best perfo
 Foam Scale | The scale of the foam distortion.
 Foam Speed | The speed of the foam distortion.
 Foam Spread | The spreading amount of the foam distortion.
-Enable Light Absorption | Toggles the _Light Absorption__ effect. The water absorbs the light, so deeper parts of the water have a darker color. This uses the depth buffer to calculate the absorption.
+Enable Light Absorption | Toggles the _Light Absorption_ effect. The water absorbs the light, so deeper parts of the water have a darker color. This uses the depth buffer to calculate the absorption.
 Depth Transparency | How deep the light gets through.
 Deep Water Color | The color of the deepest parts of the water.
 
