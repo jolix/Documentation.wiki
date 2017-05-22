@@ -59,9 +59,20 @@ Diffuse | Diffuse lighting influence.
 Enable Point Lights | Supports up to 4 point lights. Disable for better performance.
 Shading | **Flat:** Pixels inside a triangle have always the same color. Lighting is calculated in the vertex shader. <br> **VertexLit:** Lighting is calculated in the vertex shader. <br> **PixelLit:** Lighting is calculated in the fragment shader. Slowest option.
 
+### Reflection
 
+<a href="http://i.imgur.com/NrRH1Dt.png" target="_blank"><img src="http://i.imgur.com/NrRH1Dt.png"/></a>
 
-Fresnel (A) | An 8-bit alpha texture approximating a fresnel lens. A default texture is provided in the Textures subfolder.
+Property | Description
+:---|:---
+Reflection | The reflection strength of the water.
+Fresnel (A) | An 8-bit alpha texture approximating a Fresnel lens. A default texture is provided in the Textures sub-folder. The slider controls the fresnel power.
+Fresnel Color | The color of the horizon for the Fresnel effect to reflect.
+Enable Distortion | Enable reflection / refraction distortion effects. Disable for better performance.
+Reflective Distortion | Distort the reflection texture.
+Refractive Distortion | Distort the refraction texture.
+Distortion Map | Use a normal texture to distort the reflection / refraction textures. The float value controls the tile-parameter allowing the distortion to scale.
+Distortion Speed | The moving velocity of the refraction  and reflection distortion.
 
 ### Ripples
 
