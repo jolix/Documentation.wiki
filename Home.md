@@ -15,21 +15,16 @@ Latest online documentation: https://github.com/jolix/Low-Poly-Water/wiki
 
 2. Select the prefab object in the scene.
 
-      <a href="http://i.imgur.com/nR1Lqul.png" target="_blank"><img src="http://i.imgur.com/nR1Lqul.png"/></a>
+      <a href="http://i.imgur.com/oHIOhfS.png" target="_blank"><img src="http://i.imgur.com/oHIOhfS.png"/></a>
 
 
 3. Adjust the properties to your liking using the inspector window.
 
-## Performance Tips
-
-The Low Poly Water asset is optimized for performance. All wave and ripple calculations are performed on the GPU. The CPU-load is negligible. However, some high quality features could still be too heavy for very low-end hardware. 
-If performance is an issue, **Flat** or **VertexLit** **Shading** is recommended. Furthermore, if waves are not required, turning them off is the way to go. **LowQuality** waves are a lot faster than **HighQuality** ones. Lastly, disabling the **Shore Blend** feature can boost performance as well.
-
 ## Property Documentation
 
-<a href="http://i.imgur.com/Im5wdTP.png" target="_blank"><img src="http://i.imgur.com/Im5wdTP.png"/></a>
-
 ### LowPolyWater.cs Script
+
+<a href="http://i.imgur.com/CJGXCQ7.png" target="_blank"><img src="http://i.imgur.com/CJGXCQ7.png"/></a>
 
 Property | Description
 :---|:---
