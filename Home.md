@@ -117,14 +117,36 @@ Deep Water Color | The color of the deepest parts of the water.
 
 ### Other
 
-<a href="http://i.imgur.com/4U4FkE3.png" target="_blank"><img src="http://i.imgur.com/4U4FkE3.png"/></a>
+<a href="http://i.imgur.com/JdFi5o9.png" target="_blank"><img src="http://i.imgur.com/JdFi5o9.png"/></a>
 
 
 Property | Description
 :---|:---
 Global Scale | The global scale of the waves and ripples.
 Noise Texture (A) | A single-channel (8-bit alpha) texture with random numbers between 0 and 255.
+Write to Depth Buffer | Render to the Z-Buffer. Enabling this allows image effects that use the Z-Buffer (like Depth of Field) to work properly. If shadows are enabled, the mesh is written to the depth buffer by default.
 Show Surface Underwater | If this is enabled, back-face culling is turned off (_Cull Off_). An underwater system or underwater effects are not supported. Disable for best performance.
+
+# Floating Objects / Wave Displacement
+
+This feature is still in development and not fully supported.
+
+To enable floating:
+ 
+1. Uncomment line 5 of `LowPolyWaterv2/Shaders/LowPolyWaterAdvanced.shader`:
+
+    `#define LPW_DISPLACE`
+
+2. Set `enableDisplace` to `true` at line 30 of `LowPolyWaterv2/Scripts/LowPolyWaterScript.cs`:
+
+    `static bool enableDisplace = true;`
+
+3. Make sure _Enable Waves_ is set to _HighQuality_ in the material inspector.
+
+4. The vertical displacement is returned by:
+
+    `float LPWAsset.Displacement.Get(Vector3 position, Material waterMaterial);`
+
 
 # Version Notes
 v2.00:
