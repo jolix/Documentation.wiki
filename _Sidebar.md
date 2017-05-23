@@ -7,6 +7,6 @@
   * [Waves](https://github.com/jolix/Low-Poly-Water/wiki#waves)
   * [Depth Effects](https://github.com/jolix/Low-Poly-Water/wiki#depth-effects)
   * [Other](https://github.com/jolix/Low-Poly-Water/wiki#other)
-* [Floating Objects / Wave Displacement](https://github.com/jolix/Draft/wiki#floating-objects--wave-displacement)
+* [Floating Objects / Wave Displacement](https://github.com/jolix/Low-Poly-Water/wiki#floating-objects--wave-displacement)
 * [Version Notes](https://github.com/jolix/Low-Poly-Water/wiki#version-notes)
 * [Refunds](https://github.com/jolix/Low-Poly-Water/wiki#refunds)
