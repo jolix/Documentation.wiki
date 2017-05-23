@@ -5,7 +5,7 @@ Welcome to the wiki and thank you for purchasing Low Poly Water!
 
 For support and feedback: [jolixmail@gmail.com](mailto:jolixmail@gmail.com) 
 <br>
-<!---Latest online documentation: https://github.com/jolix/Low-Poly-Water/wiki-->
+Latest online documentation: https://github.com/jolix/Low-Poly-Water/wiki
 
 <strong>Supports:</strong><br>
 ☑ [Shader Model 3.0](https://docs.unity3d.com/Manual/SL-ShaderCompileTargets.html) or higher <br>
