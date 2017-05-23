@@ -8,8 +8,8 @@ For support and feedback: [jolixmail@gmail.com](mailto:jolixmail@gmail.com)
 <!---Latest online documentation: https://github.com/jolix/Low-Poly-Water/wiki-->
 
 <strong>Supports:</strong><br>
-☑ Shader Model 3.0 or higher <br>
-☑ Mobile devices (SM 3.0+)<br>
+☑ [Shader Model 3.0](https://docs.unity3d.com/Manual/SL-ShaderCompileTargets.html) or higher <br>
+☑ Mobile devices with [Shader Model 3.0](https://docs.unity3d.com/Manual/SL-ShaderCompileTargets.html) or higher.<br>
 ☑ Virtual reality devices<br>
 ☑ Desktop and consoles<br>
 
